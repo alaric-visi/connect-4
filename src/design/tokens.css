@@ -1,0 +1,89 @@
+/*
+ * Design tokens. tokens.ts holds the same colours for TypeScript and explains
+ * them; tokens.test.ts fails if the two drift apart.
+ *
+ * Yellow (--c-signal) only marks things. On light surfaces, marks use --c-ink.
+ */
+
+:root {
+  --c-signal: #ebdb49;
+
+  --c-wall-light: #696865;
+  --c-wall: #5a5957;
+  --c-wall-dark: #4c4b49;
+  --c-table: #e2e1dc;
+  --c-table-shadow: #d3d2cc;
+  --c-table-edge: #bdbcb6;
+  --c-paper: #f5f4f0;
+
+  --c-board: #1d1d1c;
+  --c-board-edge: #2e2e2c;
+  --c-hole: #060606;
+  --c-rail: #a3a3a0;
+  --c-rail-light: #c2c2bf;
+  --c-rail-dark: #7c7c79;
+  --c-belt: #232321;
+  --c-carriage: #141412;
+  --c-tube: #5a5a58;
+  --c-tube-light: #7d7d7a;
+  --c-tube-dark: #3c3c3a;
+
+  --c-panel: #575754;
+  --c-panel-edge: #444441;
+  --c-screw: #a9a8a3;
+  --c-engraving: #dddcd6;
+  --c-button: #2c2c2a;
+  --c-button-rim: #1a1a19;
+  --c-lcd-face: #c8c8c1;
+  --c-lcd-on: #1a1a19;
+
+  --c-disc-light: #eeede8;
+  --c-disc-light-rim: #cfcec7;
+  --c-disc-dark: #55554f;
+  --c-disc-dark-rim: #8e8e88;
+  --c-disc-dark-ridge: #6a6a64;
+
+  --c-on-wall: #ffffff;
+  --c-on-wall-muted: #ecebe6;
+  --c-ink: #151515;
+  --c-ink-muted: #4e4d49;
+
+  /* Type */
+  --font-sans: 'Inter Variable', 'Helvetica Neue', Helvetica, Arial, sans-serif;
+  --weight-light: 300;
+  --weight-book: 350;
+  --weight-regular: 400;
+  --weight-medium: 500;
+  --size-figure: 72px;
+  --size-label: 20px;
+  --size-label-detail: 14px;
+  --size-caption: 17px;
+  --size-body: 16px;
+  --size-small: 13px;
+
+  /* Annotation lines */
+  --line-stroke: 2px;
+  --line-box-padding: 8px;
+  --line-hairline: 1px;
+  --line-rule: 1.5px;
+
+  /* Space and shape */
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --space-xxl: 32px;
+  --space-xxxl: 48px;
+  --radius-machined: 2px;
+  --radius-panel: 4px;
+
+  /* Motion */
+  --dur-fast: 120ms;
+  --dur-base: 220ms;
+  --dur-slow: 420ms;
+  --dur-label-fade: 600ms;
+  --ease-gravity: cubic-bezier(0.55, 0, 1, 0.45);
+  --ease-carriage: cubic-bezier(0.4, 0, 0.2, 1);
+  --ease-out: cubic-bezier(0.2, 0, 0, 1);
+}

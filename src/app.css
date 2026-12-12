@@ -1,0 +1,14 @@
+/* The page around the live scene. */
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: var(--c-wall-dark);
+}
+
+#app {
+  height: 100svh;
+  min-height: 320px;
+  min-width: 320px;
+}
